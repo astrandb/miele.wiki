@@ -4,7 +4,7 @@ For more advanced functions you must use services in Home Assistant. These servi
 
 ### miele.set_program
 Choose the device you want to adress in the UI. Note that you must not address an entity.
-You must specify programId. Other parameters are optional. The support is depending on the capabilities of the device.
+You must specify programId. Other parameters are optional. The support for extra parameters is depending on the capabilities of the device.
 
 Example of service data:
 ```yaml
