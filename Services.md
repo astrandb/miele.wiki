@@ -10,6 +10,15 @@ Example of service data:
 ```yaml
 programId: 24
 ```
+Start oven with conventional heat with a duration of 1 hour and 15 minutes and a temperature of 200 C
+
+```yaml
+programId: 24
+duration:
+  - 1
+  - 15
+temperature: 220
+```
 
 Full example in yaml mode:
 
