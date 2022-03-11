@@ -30,3 +30,6 @@ data:
   programId: 24
 ```
 
+### miele.generic_action
+### miele.process_action
+### miele.raw
