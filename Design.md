@@ -6,7 +6,7 @@ This integration is a best effort attempt to enable monitoring and control of su
 
 All help with debugging and requests for new features are welcomed.
 
-## General mapping philosophy
+## General design philosophy
 
 The device capabilities matrix from Miele is used as a base for creating interface elements in HA. However the available matrix is both incorrect and incomplete comapred to the real world so there are excemptions and additions in the integration.
 
@@ -17,3 +17,5 @@ The device capabilities matrix from Miele is used as a base for creating interfa
 * Setting of programs is not supported with interface elements in HA. These functions can be handled with service calls from automations or scripts.
 
 * The less common sensors and controls are created as hidden entities in HA in order to avoid cluttering of the UI. These entities can easily be enabled by the user if needed.
+
+* Changes in device status is pushed in real time from the API. The updates are perceived as immediate most of the times, but sometimes it can take a couple of seconds or even more. Polling of status every minute is used as a backup if the real time stream stops.
