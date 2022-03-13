@@ -34,3 +34,21 @@ data:
 ### miele.generic_action
 ### miele.process_action
 ### miele.raw
+Send raw command to `/devices/{deviceId}/actions` endpoint 
+The deviceId (serial number) of the device can be found among attributes to the status sensor.
+
+Examle to set target temperature on a freezer
+```yaml
+serialno: 123456
+extra:
+  targetTemperature:
+    - zone: 1
+      value: -18
+```
+
+Examle to start superfreezing mode on a freezer
+```yaml
+serialno: 123456
+extra:
+  processAction: 4
+```
