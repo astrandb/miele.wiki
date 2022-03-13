@@ -1,0 +1,2 @@
+This integration uses the features built into Home Assistant to localize sensor values.
+Device and sensor names are always created in English. They can of course be renamed by the user after initial setup.
