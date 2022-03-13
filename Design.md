@@ -1,3 +1,4 @@
+# How Miele devices are represented in Home Assistant
 ## Background
 There is no simple solution to map the functions of a Miele houshold appliance to the available tools in Home Assistant. The situation is quite complex with the physical device, Miele's own mobile apps, the public 3:rd party API and the capabilities of Home Assistant. The official documentation from Miele is also sparse and in many cases incorrect. Different models of e.g. washing machines are also behaving differently when it comes to presentation of status and possibility to control functions.
 
