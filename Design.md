@@ -4,7 +4,7 @@ There is no simple solution to map the functions of a Miele houshold appliance t
 
 This integration is a best effort attempt to enable monitoring and control of suppported appliances from Miele. It can never be perfect but it should be good enough for most users.
 
-All help with debugging and requests for new features are welcomed.
+All help with debugging, PR:s and requests for new features are welcomed.
 
 ## General design philosophy
 
