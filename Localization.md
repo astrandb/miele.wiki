@@ -1,5 +1,5 @@
 This integration uses the features built into Home Assistant to localize sensor values, program names etc.
-Device and sensor names are always created in English. They can of course be renamed by the user after initial setup.
+Names of entities (sensors, switches etc) are created in the global language in Home Assitant. English is used as fallback if the specific language is not supported by the integration. Device are always created in English. They can of course be renamed by the user after initial setup.
 
 PR:s with new translation files are welcome.
 
