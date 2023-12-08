@@ -18,4 +18,4 @@ The device capabilities matrix from Miele is used as a base for creating interfa
 
 * The less common sensors and controls are created as hidden entities in HA in order to avoid cluttering of the UI. These entities can easily be enabled by the user if needed.
 
-* Changes in device status is pushed in real time from the API. The updates are perceived as immediate most of the times, but sometimes it can take a couple of seconds or even more. Polling of status every minute is used as a backup if the real time stream stops.
+* Changes in device status are pushed in real time from the API. The updates are perceived as immediate most of the times, but sometimes it can take a couple of seconds or even more. Polling of status every minute is used as a backup if the real time stream stops.
